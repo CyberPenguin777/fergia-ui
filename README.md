@@ -24,7 +24,7 @@ Puedes descargar el APK de demostración desde la sección de [Releases](https:/
 
 ## Seguridad
 
-Se revisaron los archivos fuente antes de publicar: no hay credenciales, claves API ni datos personales reales. Los campos de conexión en `settings_viewmodel.dart` conservan únicamente valores de ejemplo (`https://tu-servidor:8123` y `TU_TOKEN_DE_ACCESO`).
+Los campos de conexión en `settings_viewmodel.dart` conservan únicamente valores de ejemplo (`https://tu-servidor:8123` y `TU_TOKEN_DE_ACCESO`).
 
 ## Arquitectura en `lib/`
 
