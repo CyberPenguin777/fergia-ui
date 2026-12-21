@@ -10,6 +10,14 @@ La aplicación está preparada para conectarse a un servidor externo encargado d
 
 Para probar la interfaz de forma independiente, se incluye `MockConsumptionRepositoryImpl`, un repositorio en memoria que genera lecturas simuladas locales cada tres segundos.
 
+Además, **la pantalla de inicio de sesión (`LoginView`) no está activa ni conectada a autenticación**: funciona únicamente como vista demostrativa (el botón de acceso navega directo al panel sin validar credenciales, y las opciones de recuperación de contraseña, registro y acceso con cuentas externas no tienen lógica conectada).
+
+## Capturas de la interfaz
+
+| Inicio | Estadísticas | Insights | Historial | Configuración |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="./assets/capturas/01-inicio.png" alt="Pantalla de inicio de Fergía UI" width="160"> | <img src="./assets/capturas/02-estadisticas.png" alt="Pantalla de estadísticas de Fergía UI" width="160"> | <img src="./assets/capturas/03-insights.png" alt="Pantalla de insights de Fergía UI" width="160"> | <img src="./assets/capturas/04-historial.png" alt="Pantalla de historial de Fergía UI" width="160"> | <img src="./assets/capturas/05-configuracion.png" alt="Pantalla de configuración de Fergía UI" width="160"> |
+
 ## Diagrama del circuito (referencia del proyecto)
 
 El hardware de referencia del equipo utiliza un **Wemos D1 Mini ESP32**, un medidor de energía **JSY-MK-194**, una pantalla **OLED 0.96" I2C (128×64)** y una fuente **MeanWell APV-8-5 (5 V)**.
