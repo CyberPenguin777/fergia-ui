@@ -46,27 +46,19 @@ jobs:
 
       - name: Configurar espejo de Maven Central (evita errores 429)
         run: |
-          mkdir -p ~/.gradle/init.d
-          cat << 'EOF' > ~/.gradle/init.d/maven-mirror.gradle
-          def gcpMirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
-          allprojects {
-            repositories {
-              maven { url = gcpMirror }
-              all { ArtifactRepository repo ->
-                if (repo instanceof MavenArtifactRepository) {
-                  def url = repo.url.toString()
-                  if (url.startsWith('https://repo.maven.apache.org/maven2') || url.startsWith('https://repo1.maven.org/maven2')) {
-                    repo.url = gcpMirror
-                  }
-                }
-              }
-            }
-          }
-          settingsEvaluated { settings ->
-            settings.pluginManagement.repositories {
-              maven { url = gcpMirror }
-            }
-          }
+          python3 - << 'EOF'
+          from pathlib import Path
+          mirror = 'maven { url = uri("https://maven-central.storage-download.googleapis.com/maven2/") }'
+          for path_str in ["android/settings.gradle.kts", "android/build.gradle.kts"]:
+              p = Path(path_str)
+              if not p.exists():
+                  continue
+              text = p.read_text()
+              if "maven-central.storage-download.googleapis.com" not in text:
+                  text = text.replace("mavenCentral()", f"{mirror}\n        mavenCentral()")
+                  text = text.replace("gradlePluginPortal()", f"{mirror}\n        gradlePluginPortal()")
+                  p.write_text(text)
+                  print(f"Actualizado {path_str}")
           EOF
 
       - name: Compilar APK release
