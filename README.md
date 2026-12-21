@@ -1,12 +1,26 @@
 # Fergía UI
 
-Interfaz móvil desarrollada en Flutter para visualizar el consumo eléctrico, el historial de eventos y las recomendaciones de un contacto inteligente.
+Interfaz móvil desarrollada en Flutter para **InnovaTecNM**, diseñada para visualizar el consumo eléctrico, el historial de eventos y las recomendaciones de un contacto inteligente.
 
-## Alcance del repositorio
+## Alcance y participación
 
-Este repositorio contiene **únicamente la capa visual (frontend)**. La aplicación está diseñada para conectarse a un servidor externo (backend) encargado de recibir y servir las lecturas reales de los dispositivos; dicho backend no forma parte de este proyecto.
+Este repositorio contiene **únicamente la capa visual (frontend)**. Mi participación en el proyecto se limitó al **diseño visual y la implementación de la interfaz móvil en Flutter**: no realicé el armado físico, la soldadura del circuito ni el desarrollo del servidor (backend).
+
+La aplicación está preparada para conectarse a un servidor externo encargado de recibir y servir las lecturas reales de los dispositivos; dicho backend no está disponible en este repositorio.
 
 Para probar la interfaz de forma independiente, se incluye `MockConsumptionRepositoryImpl`, un repositorio en memoria que genera lecturas simuladas locales cada tres segundos.
+
+## Diagrama del circuito (referencia del proyecto)
+
+El hardware de referencia del equipo utiliza un **Wemos D1 Mini ESP32**, un medidor de energía **JSY-MK-194**, una pantalla **OLED 0.96" I2C (128×64)** y una fuente **MeanWell APV-8-5 (5 V)**.
+
+![Diagrama del circuito de Fergía](./assets/circuito-fergia.png)
+
+> **Advertencia de seguridad:** este diagrama trabaja con tensión de red eléctrica (CA), la cual puede ser muy peligrosa. Úsalo únicamente como referencia técnica y bajo tu propia responsabilidad.
+
+## Descarga (APK)
+
+Puedes descargar el APK de demostración desde la sección de [Releases](https://github.com/CyberPenguin777/fergia-ui/releases) (compilación de prueba con datos simulados locales).
 
 ## Seguridad
 
