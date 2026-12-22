@@ -1,20 +1,16 @@
 # Fergía UI
 
-Interfaz móvil desarrollada en Flutter para **InnovaTecNM**, diseñada para visualizar el consumo eléctrico, el historial de eventos y las recomendaciones de un contacto inteligente.
+Fergía muestra el consumo eléctrico de un contacto inteligente. Desde el teléfono se pueden revisar las lecturas y consultar recomendaciones de uso.
 
 <p align="center">
   <img src="./assets/fergia-proyecto.jpg" alt="Prototipo físico y aplicación móvil de Fergía" width="460">
 </p>
 
-## Alcance y participación
+## Mi participación en InnovaTecNM
 
-Este repositorio contiene **únicamente la capa visual (frontend)**. Mi participación en el proyecto se limitó al **diseño visual y la implementación de la interfaz móvil en Flutter**: no realicé el armado físico, la soldadura del circuito ni el desarrollo del servidor (backend).
+Diseñé e implementé la interfaz móvil en Flutter. El equipo trabajó por separado en el circuito y el servidor.
 
-La aplicación está preparada para conectarse a un servidor externo encargado de recibir y servir las lecturas reales de los dispositivos; dicho backend no está disponible en este repositorio.
-
-Para probar la interfaz de forma independiente, se incluye `MockConsumptionRepositoryImpl`, un repositorio en memoria que genera lecturas simuladas locales cada tres segundos.
-
-Además, **la pantalla de inicio de sesión (`LoginView`) no está activa ni conectada a autenticación**: funciona únicamente como vista demostrativa (el botón de acceso navega directo al panel sin validar credenciales, y las opciones de recuperación de contraseña, registro y acceso con cuentas externas no tienen lógica conectada).
+La demostración genera lecturas locales cada tres segundos mediante `MockConsumptionRepositoryImpl`. El botón de acceso abre el panel sin validar credenciales. El registro y la recuperación de contraseña son vistas de muestra.
 
 ## Capturas de la interfaz
 
@@ -32,7 +28,7 @@ El hardware de referencia del equipo utiliza un **Wemos D1 Mini ESP32**, un medi
 
 ## Descarga (APK)
 
-Puedes descargar el APK **release** (`v1.1.0`, ~48 MB, compilado con GitHub Actions desde el código limpio) en la sección de [Releases](https://github.com/CyberPenguin777/fergia-ui/releases). Incluye datos simulados locales para explorar todas las vistas sin servidor backend.
+[Descargar el APK de prueba](https://github.com/CyberPenguin777/fergia-ui/releases)
 
 ## Seguridad
 
