@@ -40,8 +40,6 @@ class _LoginViewState extends State<LoginView> {
                   const SizedBox(height: 40),
                   _buildLoginButton(),
                   const SizedBox(height: 30),
-                  _buildSocialLogin(),
-                  const SizedBox(height: 40),
                   _buildRegisterLink(),
                 ],
               ),
@@ -193,44 +191,6 @@ class _LoginViewState extends State<LoginView> {
           style: TextStyle(fontWeight: FontWeight.bold, letterSpacing: 1.5, fontSize: 16),
         ),
       ),
-    );
-  }
-
-  Widget _buildSocialLogin() {
-    return Column(
-      children: [
-        const Row(
-          children: [
-            Expanded(child: Divider(color: Colors.white10)),
-            Padding(
-              padding: EdgeInsets.symmetric(horizontal: 15),
-              child: Text("O continúa con", style: TextStyle(color: Colors.white24, fontSize: 12)),
-            ),
-            Expanded(child: Divider(color: Colors.white10)),
-          ],
-        ),
-        const SizedBox(height: 25),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            _socialIcon(Icons.apple),
-            const SizedBox(width: 25),
-            _socialIcon(Icons.g_mobiledata_rounded, isGoogle: true),
-          ],
-        ),
-      ],
-    );
-  }
-
-  Widget _socialIcon(IconData icon, {bool isGoogle = false}) {
-    return Container(
-      padding: const EdgeInsets.all(15),
-      decoration: BoxDecoration(
-        color: Colors.white.withOpacity(0.05),
-        shape: BoxShape.circle,
-        border: Border.all(color: Colors.white10),
-      ),
-      child: Icon(icon, color: Colors.white, size: 30),
     );
   }
 
