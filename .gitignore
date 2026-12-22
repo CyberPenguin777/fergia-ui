@@ -5,3 +5,18 @@ build/
 .flutter-plugins-dependencies
 .DS_Store
 *.iml
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Archivos del sistema
+Thumbs.db
+
+# Cachés y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.class
